@@ -21,6 +21,7 @@ VFS（Vancouver Film School）GD13 班 **Unreal 1** 课程配套工程 "Lame FPS
 | `lesson-4` | Lesson 4 | WeaponGuns I |
 | `lesson-5` | Lesson 5 | WeaponGuns II |
 | `lesson-6` | Lesson 6 | WeaponGuns III |
+| `lesson-7` | Lesson 7 | GameLevel |
 
 ## 怎么用
 
