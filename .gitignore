@@ -1,0 +1,33 @@
+# Unreal Engine — 生成物，不入库
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Platforms/*/Binaries/
+Platforms/*/Build/
+Platforms/*/Intermediate/
+
+# IDE / 编译中间件
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# 打包 / 归档
+*.zip
+*.rar
+*.7z
+
+# Office 临时锁文件
+~$*
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store

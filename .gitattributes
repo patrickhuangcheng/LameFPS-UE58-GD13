@@ -1,0 +1,20 @@
+# 全仓库禁用任何换行符/文本转换，保证 UE 资产字节级一致
+* -text
+
+# 显式标记二进制（工具链友好，git 不会尝试 diff）
+*.uasset binary
+*.umap binary
+*.upk binary
+*.udk binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.bmp binary
+*.psd binary
+*.fbx binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.ttf binary
+*.uasset filter=lfs diff=lfs merge=lfs -text
